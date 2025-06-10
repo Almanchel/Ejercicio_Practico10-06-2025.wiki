@@ -19,7 +19,7 @@ Sistema web para un hotel 5 estrellas que incluye:
 * MySQL.
 
 
-### `Estructura de proyecto`
+
 
 
 
